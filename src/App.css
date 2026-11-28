@@ -1,0 +1,147 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7f5;
+}
+
+.header {
+  background: #319b78;
+  color: white;
+  text-align: center;
+  padding: 35px;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.stats {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  color: #319b78;
+}
+
+.form-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.form-section h2,
+.pets-section h2 {
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 180px;
+}
+
+button {
+  background: #319b78;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #267b60;
+}
+
+.pets-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.pets-heading input {
+  max-width: 280px;
+}
+
+.pet-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.pet-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.pet-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.pet-info {
+  padding: 20px;
+}
+
+.pet-info h3 {
+  color: #319b78;
+  margin-bottom: 12px;
+}
+
+.pet-info p {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .pets-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pets-heading input {
+    max-width: 100%;
+  }
+}
